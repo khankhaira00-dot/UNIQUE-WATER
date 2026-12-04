@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#061b35">
+<meta name="description" content="UNIQUE WATER — Pure drinking water with convenient home delivery in Multan. Order on WhatsApp.">
+<title>UNIQUE WATER | Pure Water. Pure Life.</title>
+<style>
+:root{--navy:#061b35;--blue:#087fbd;--cyan:#42d8ee;--ice:#eafaff;--ink:#102b43;--muted:#60788d;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,Arial,sans-serif;color:var(--ink);background:#f7fcff;line-height:1.6}
+a{text-decoration:none;color:inherit}
+header{position:sticky;top:0;z-index:20;background:rgba(5,24,47,.96);backdrop-filter:blur(12px);color:white;border-bottom:1px solid #ffffff20}
+.nav{max-width:1180px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:2px;font-size:18px}
+.logo-mark{width:38px;height:38px;border-radius:50% 50% 50% 8px;transform:rotate(-45deg);background:linear-gradient(145deg,#a8f7ff,#0786c8);box-shadow:0 0 24px #36d9f077;position:relative}
+.logo-mark:after{content:"";position:absolute;inset:8px;border:2px solid #fff;border-radius:50% 50% 50% 8px}
+.navlinks{display:flex;align-items:center;gap:25px;font-size:13px;color:#d8eafa}
+.navlinks a:hover{color:var(--cyan)}
+.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 19px;border-radius:30px;background:linear-gradient(100deg,#079bd2,#42d8ee);color:#03233a;font-weight:800;font-size:13px;box-shadow:0 8px 25px #00bde533;transition:.2s}
+.nav-cta:hover,.btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px #00bde555}
+.hero{min-height:650px;display:flex;align-items:center;position:relative;overflow:hidden;color:white;background:radial-gradient(ellipse at 76% 45%,#087eb4 0,#073a65 28%,#061b35 68%)}
+.hero:before,.hero:after{content:"";position:absolute;border:1px solid #8ceeff25;border-radius:50%;width:620px;height:620px;right:-130px;top:20px}
+.hero:after{width:470px;height:470px;right:-55px;top:95px;border-color:#8ceeff35}
+.hero-inner{max-width:1180px;width:100%;margin:auto;padding:90px 22px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:35px;position:relative;z-index:1}
+.eyebrow{color:#76edff;font-size:11px;letter-spacing:4px;font-weight:800;text-transform:uppercase;margin-bottom:20px}
+h1{font-size:clamp(46px,7vw,82px);line-height:.98;letter-spacing:-3px;margin-bottom:24px}
+h1 span{display:block;color:#69e7f8}
+.hero-copy{max-width:520px;color:#d0e5f3;font-size:17px;margin-bottom:30px}
+.hero-actions{display:flex;gap:13px;flex-wrap:wrap}
+.btn-outline{border:1px solid #b9edff70;color:white;padding:11px 19px;border-radius:30px;font-size:13px;font-weight:700}
+.hero-visual{height:430px;display:grid;place-items:center;position:relative}
+.water-orb{width:min(340px,75vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 25%,#d7ffff 0,#65e6f5 9%,#0e9ccc 28%,#075184 60%,#052d50 75%);box-shadow:inset -25px -25px 50px #001d3a99,inset 15px 15px 40px #ffffff55,0 0 90px #22c9f455;position:relative}
+.water-orb:before{content:"";position:absolute;width:55%;height:18%;top:13%;left:17%;border-radius:50%;background:#ffffff70;filter:blur(12px);transform:rotate(-35deg)}
+.water-orb:after{content:"PURE";position:absolute;inset:0;display:grid;place-items:center;color:#eaffff;font-size:36px;letter-spacing:9px;font-weight:900;text-shadow:0 4px 20px #003b65}
+.orb-caption{position:absolute;bottom:16px;right:0;background:#ffffff12;border:1px solid #ffffff35;padding:13px 18px;border-radius:14px;backdrop-filter:blur(12px);font-size:12px;color:#e4fbff}
+.trustbar{background:white;box-shadow:0 10px 35px #0b45600b}
+.trust-inner{max-width:1180px;margin:auto;padding:22px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.trust-item{display:flex;align-items:center;justify-content:center;gap:12px;color:#31536c;font-size:13px;font-weight:700}
+.trust-icon{width:38px;height:38px;border-radius:12px;background:var(--ice);display:grid;place-items:center;color:#078ac4;font-size:18px}
+section{padding:88px 22px}
+.section-inner{max-width:1120px;margin:auto}
+.section-head{text-align:center;max-width:650px;margin:0 auto 45px}
+.kicker{color:#078fc6;font-size:11px;letter-spacing:3px;text-transform:uppercase;font-weight:900;margin-bottom:10px}
+h2{font-size:clamp(30px,4vw,46px);line-height:1.12;color:var(--navy);letter-spacing:-1.5px;margin-bottom:14px}
+.section-head p{color:var(--muted);font-size:15px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.feature{padding:29px;border:1px solid #e0eff6;background:white;border-radius:20px;box-shadow:0 12px 35px #0a43600a}
+.feature-icon{width:52px;height:52px;border-radius:16px;background:linear-gradient(145deg,#e7fbff,#c9f2ff);display:grid;place-items:center;font-size:25px;margin-bottom:20px}
+.feature h3{font-size:18px;color:var(--navy);margin-bottom:8px}
+.feature p{font-size:13px;color:var(--muted)}
+.delivery{background:linear-gradient(120deg,#061b35,#07527a);color:white;overflow:hidden;position:relative}
+.delivery .section-inner{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:50px}
+.delivery h2{color:white}
+.delivery p{color:#c4e1ef;max-width:520px;margin-bottom:25px}
+.delivery-art{min-height:270px;border:1px solid #ffffff30;border-radius:28px;background:radial-gradient(circle at 50% 40%,#1bb4d5aa,#0a4d78 48%,#062847);display:grid;place-items:center;font-size:100px;box-shadow:inset 0 0 60px #7beaff20}
+.products{background:#f1faff}
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.product{background:white;border-radius:20px;padding:25px;border:1px solid #deeff7;text-align:center}
+.product-art{height:155px;border-radius:16px;background:linear-gradient(145deg,#e4fbff,#bdefff);display:grid;place-items:center;font-size:72px;margin-bottom:18px}
+.product h3{color:var(--navy);margin-bottom:5px}
+.product p{font-size:13px;color:var(--muted)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.contact-card{background:white;border:1px solid #e1eef5;border-radius:20px;padding:30px}
+.contact-card h3{font-size:21px;color:var(--navy);margin-bottom:15px}
+.contact-line{padding:13px 0;border-bottom:1px solid #edf3f6;color:#4c687c;font-size:14px}
+.contact-line strong{color:var(--navy)}
+.map-placeholder{min-height:245px;border-radius:18px;background:linear-gradient(135deg,#e4f8ff,#c9edfa);display:grid;place-items:center;text-align:center;padding:25px;color:#24536e}
+.map-placeholder span{font-size:45px;display:block;margin-bottom:8px}
+footer{background:#04162b;color:#b8d0df;padding:35px 22px}
+.footer-inner{max-width:1120px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:12px}
+.footer-brand{color:white;font-weight:900;letter-spacing:2px;font-size:16px}
+.whatsapp-float{position:fixed;right:20px;bottom:20px;z-index:30;background:#20c86a;color:white;border-radius:50px;padding:14px 19px;font-size:13px;font-weight:900;box-shadow:0 10px 30px #008b4544}
+@media(max-width:760px){
+ .nav{padding:12px 16px}.navlinks{display:none}.nav-cta{padding:10px 13px;font-size:11px}
+ .hero{min-height:auto}.hero-inner{grid-template-columns:1fr;padding:75px 22px 45px;gap:10px}
+ h1{font-size:57px}.hero-copy{font-size:15px}.hero-visual{height:300px}.water-orb{width:240px}
+ .trust-inner{grid-template-columns:1fr;gap:12px}.trust-item{justify-content:flex-start}
+ section{padding:65px 18px}.features,.product-grid{grid-template-columns:1fr}
+ .delivery .section-inner,.contact-grid{grid-template-columns:1fr}.delivery-art{min-height:200px;font-size:75px}
+ .footer-inner{flex-direction:column}.orb-caption{right:5px;bottom:0}
+}
+</style>
+</head>
+<body>
+<header>
+ <nav class="nav">
+  <a class="logo" href="#home"><span class="logo-mark"></span><span>UNIQUE WATER</span></a>
+  <div class="navlinks"><a href="#about">About</a><a href="#services">Why Us</a><a href="#products">Products</a><a href="#contact">Contact</a></div>
+  <a class="nav-cta" href="https://wa.me/923006285354?text=Assalam-o-Alaikum%2C%20mujhe%20water%20order%20karna%20hai" target="_blank" rel="noopener">ORDER ON WHATSAPP ↗</a>
+ </nav>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="hero-inner">
+  <div>
+   <div class="eyebrow">Pure water • Better living</div>
+   <h1>PURE WATER.<span>PURE LIFE.</span></h1>
+   <p class="hero-copy">A refreshing choice for your everyday drinking water needs. Enjoy convenient service and home delivery from UNIQUE WATER.</p>
+   <div class="hero-actions">
+    <a class="btn" href="https://wa.me/923006285354?text=Assalam-o-Alaikum%2C%20mujhe%20water%20order%20karna%20hai" target="_blank" rel="noopener">💧 Order Now</a>
+    <a class="btn-outline" href="#about">Discover UNIQUE WATER</a>
+   </div>
+  </div>
+  <div class="hero-visual"><div class="water-orb"></div><div class="orb-caption">CLEAN DRINKING WATER<br><strong>HOME DELIVERY AVAILABLE</strong></div></div>
+ </div>
+</section>
+<div class="trustbar"><div class="trust-inner">
+ <div class="trust-item"><span class="trust-icon">💧</span>Clean drinking water</div>
+ <div class="trust-item"><span class="trust-icon">🚚</span>Convenient home delivery</div>
+ <div class="trust-item"><span class="trust-icon">🤝</span>Friendly customer service</div>
+</div></div>
+<section id="about"><div class="section-inner">
+ <div class="section-head"><div class="kicker">Welcome to UNIQUE WATER</div><h2>Refreshment you can count on.</h2><p>Our goal is simple: make clean drinking water convenient for homes and families. Contact us to place your order.</p></div>
+ <div class="features" id="services">
+  <article class="feature"><div class="feature-icon">💎</div><h3>Quality Focused</h3><p>We put care and attention into the drinking water service we provide.</p></article>
+  <article class="feature"><div class="feature-icon">🏠</div><h3>Home Delivery</h3><p>Get in touch and arrange convenient delivery for your home.</p></article>
+  <article class="feature"><div class="feature-icon">📞</div><h3>Easy Ordering</h3><p>Message us directly on WhatsApp to ask questions and place an order.</p></article>
+ </div>
+</div></section>
+<section class="delivery"><div class="section-inner">
+ <div><div class="kicker">At your doorstep</div><h2>Clean water, delivered with care.</h2><p>Need drinking water for your home? UNIQUE WATER makes ordering simple. Send us a WhatsApp message and our team can help you with your order and delivery details.</p><a class="btn" href="https://wa.me/923006285354?text=Please%20share%20home%20delivery%20details" target="_blank" rel="noopener">Ask About Delivery ↗</a></div>
+ <div class="delivery-art">💧</div>
+</div></section>
+<section class="products" id="products"><div class="section-inner">
+ <div class="section-head"><div class="kicker">Our water service</div><h2>Made for everyday hydration.</h2><p>Contact us for current availability, can sizes and pricing.</p></div>
+ <div class="product-grid">
+  <article class="product"><div class="product-art">🫙</div><h3>Water Can Supply</h3><p>Convenient drinking water supply for everyday use.</p></article>
+  <article class="product"><div class="product-art">🏡</div><h3>Home Orders</h3><p>Arrange your household water order directly with us.</p></article>
+  <article class="product"><div class="product-art">🏢</div><h3>Bulk Enquiries</h3><p>Contact us to discuss larger or regular requirements.</p></article>
+ </div>
+</div></section>
+<section id="contact"><div class="section-inner">
+ <div class="section-head"><div class="kicker">Get in touch</div><h2>Let's get you refreshed.</h2><p>For orders and delivery information, contact UNIQUE WATER.</p></div>
+ <div class="contact-grid">
+  <div class="contact-card"><h3>Contact UNIQUE WATER</h3>
+   <div class="contact-line">WhatsApp / Phone: <strong>0300 6285354</strong></div>
+   <div class="contact-line">Service area: <strong>Multan, Pakistan</strong></div>
+   <div class="contact-line">Address: <strong>Budhla Road, Khadda Chowk area, Multan</strong></div>
+   <p style="margin-top:20px"><a class="btn" href="https://wa.me/923006285354?text=Assalam-o-Alaikum%2C%20UNIQUE%20WATER" target="_blank" rel="noopener">Chat on WhatsApp ↗</a></p>
+  </div>
+  <div class="map-placeholder"><div><span>📍</span><strong>Serving Multan</strong><br>Budhla Road • Khadda Chowk area<br><small>Contact us for exact delivery coverage.</small></div></div>
+ </div>
+</div></section>
+</main>
+<footer><div class="footer-inner"><div><div class="footer-brand">UNIQUE WATER</div><div>Pure water. Pure life.</div></div><div>© <span id="year"></span> UNIQUE WATER. All rights reserved.</div><div>Multan, Pakistan · 0300 6285354</div></div></footer>
+<a class="whatsapp-float" href="https://wa.me/923006285354?text=Assalam-o-Alaikum%2C%20UNIQUE%20WATER" target="_blank" rel="noopener">☘ WhatsApp Order</a>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
